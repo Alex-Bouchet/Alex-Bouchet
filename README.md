@@ -2,6 +2,8 @@
 
 # Alex Bouchet · InstructorAlex
 
+### Training Human Agents in the Age of AI Agents
+
 **Educator · Developer · Independent Researcher**
 
 I teach English, build educational software and explore open questions in mathematics with AI. One question connects these parts of my work.
